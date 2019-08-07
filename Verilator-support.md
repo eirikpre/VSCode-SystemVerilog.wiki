@@ -7,4 +7,4 @@ For Verilator support to work, a working version of Verilator is required. If yo
 
 Example gif:
 
-![compileDocument_demo.gif](docs/compileDocument_demo.gif)
+![moduleInit_example](docs/compileDocument_demo.gif)
