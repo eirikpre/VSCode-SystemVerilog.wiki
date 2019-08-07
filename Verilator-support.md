@@ -6,4 +6,5 @@ Compilation on save can be turned on from the extensions settings.
 For Verilator support to work, a working version of Verilator is required. If you are on Windows, you do need it natively installed, not on an emulated system or through WSL.
 
 Example gif:
-![compileDocument_demo.gif](/docs/compileDocument_demo.gif)
+
+![compileDocument_demo.gif](docs/compileDocument_demo.gif)
