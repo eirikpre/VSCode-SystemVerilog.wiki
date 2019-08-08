@@ -18,4 +18,4 @@ For Verilator support to work, a working version of Verilator is required. If yo
   * Default: _verilator --sv --lint-only --language 1800-2012 --Wall_
   * If not in path, replace _verilator_ with the appropriate command
 - `systemverilog.verilator.compileOnSave`: _Boolean_, compile files when saved.
-  * Default: *true*
+  * Default: *false*
